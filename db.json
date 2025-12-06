@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "title": "Créer la page d'accueil",
+      "description": "Développer l'interface utilisateur pour la page d'accueil avec React",
+      "status": "En cours",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Configurer le backend",
+      "description": "Mettre en place json-server pour l'API REST",
+      "status": "En cours"
+    },
+    {
+      "id": "3",
+      "title": "Ajouter les tests",
+      "description": "Écrire des tests unitaires pour les composants principaux",
+      "status": "À faire"
+    }
+  ]
+}
